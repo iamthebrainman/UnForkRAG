@@ -210,7 +210,3 @@ If you'd like, open a PR with fixes or feature requests — keep changes small a
 ## License
 
 This project uses an MIT-style license. Update `LICENSE` as appropriate for your project.
-
----
-
-If you'd like, I can also add example Python client snippets, tests, or a Postman collection — tell me which you'd prefer next.
