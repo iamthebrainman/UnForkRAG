@@ -2,7 +2,7 @@
 
 UnForkRAG is a small, opinionated Retrieval-Augmented Generation (RAG) toolkit designed to handle both code and prose content using a unified interface. It provides:
 
-- Fast content indexing using a 24-bit GDA hash scheme (see `gda_hash.py`).
+- Fast content indexing using a 24-bit GDA(Geometric Deterministic Addressing) hash scheme (see `gda_hash.py`).
 - Simple document storage and searching via a `Client` abstraction.
 - Multiple API compatibility layers (REST, Chroma, Qdrant, Ollama-like endpoints).
 
